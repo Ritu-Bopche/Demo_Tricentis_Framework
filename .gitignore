@@ -1,0 +1,9 @@
+.venv/
+.idea/
+__pycache__/
+.pytest_cache/
+*.pyc
+htmlcov/
+reports/
+allure-results/
+allure-report/
